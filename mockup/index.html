@@ -1,0 +1,759 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Taylor Made Law — Get Fitted.</title>
+
+<!-- Brand tokens (colors, type scale, spacing, shadows) -->
+<link rel="stylesheet" href="assets/colors_and_type.css" />
+
+<!-- Page layout + components -->
+<link rel="stylesheet" href="styles.css" />
+
+<!-- Lucide icons (used via data-lucide attributes throughout the page) -->
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js" defer></script>
+
+<!-- Page runtime (sticky-nav scroll state + Lucide hydration) -->
+<script src="script.js" defer></script>
+</head>
+<body data-screen-label="00 Homepage">
+
+<!-- ─────────── NAV ─────────── -->
+<header class="nav-wrap" id="nav-wrap">
+  <div class="nav-topbar">
+    <div class="container nav-topbar-inner">
+      <div class="tagline">
+        <span class="dot"></span>
+        <span>Tailored legal matches — bespoke representation for every case.</span>
+      </div>
+      <div class="util">
+        <a href="tel:+18005551234"><i data-lucide="phone"></i> (800) 555-1234</a>
+        <span class="sep"></span>
+        <a href="#"><i data-lucide="map-pin"></i> Find a Lawyer Near You</a>
+        <span class="sep"></span>
+        <a href="#"><i data-lucide="briefcase"></i> For Attorneys</a>
+      </div>
+    </div>
+  </div>
+  <div class="container">
+    <nav class="nav">
+      <a href="#" class="nav-logo" aria-label="Taylor Made Law">
+        <img class="for-dark" src="assets/logos/horizontal-cream.png" alt="Taylor Made Law" />
+        <img class="for-light" src="assets/logos/horizontal-purple.png" alt="Taylor Made Law" />
+      </a>
+      <div class="nav-links">
+        <a href="#" class="has-caret">Find a Lawyer</a>
+        <a href="#" class="has-caret">Practice Areas</a>
+        <a href="#">How It Works</a>
+        <a href="#">Resources</a>
+        <a href="#">About</a>
+      </div>
+      <div class="nav-actions">
+        <a class="sign-in" href="#">Sign In</a>
+        <a class="btn btn-primary" href="#">Get Fitted <i data-lucide="arrow-right" class="icon icon-right"></i></a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<!-- ─────────── HERO ─────────── -->
+<section class="hero" data-screen-label="Hero">
+  <div class="hero-bg">
+    <video
+      class="hero-video"
+      autoplay
+      muted
+      loop
+      playsinline
+      preload="auto"
+      poster="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=2000&q=80"
+      aria-hidden="true">
+      <source src="https://taylormadelstg.wpenginepowered.com/wp-content/uploads/2026/05/video.mp4" type="video/mp4" />
+    </video>
+    <div class="grid-overlay"></div>
+  </div>
+  <div class="container hero-inner">
+    <div class="hero-copy">
+      <span class="eyebrow hero-eyebrow">A Private Legal Marketplace</span>
+      <h1>Find the right lawyer near you. <span class="accent"></span></h1>
+      <p class="lede">Taylor Made Law is the smarter way to find a personal injury lawyer, car accident attorney, criminal defense lawyer, or any legal expert you need, matched to your exact case, location, and budget.</p>
+      <div class="hero-actions">
+        <a class="btn btn-cherry btn-lg" href="#">Get Fitted <i data-lucide="arrow-right" class="icon icon-right"></i></a>
+        <a class="btn btn-outline-cream btn-lg" href="#"><i data-lucide="play" class="icon"></i> See How It Works</a>
+      </div>
+      <div class="hero-trust">
+        <div class="avatars">
+          <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=160&h=160&q=80" alt="Attorney" />
+          <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=160&h=160&q=80" alt="Attorney" />
+          <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=160&h=160&q=80" alt="Attorney" />
+          <img src="https://images.unsplash.com/photo-1556157382-97eda2d62296?auto=format&fit=crop&w=160&h=160&q=80" alt="Attorney" />
+        </div>
+        <div>
+          <div class="stars">★★★★★ 4.9 / 5</div>
+          <div>Trusted by 5,000+ clients matched with vetted attorneys</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─────────── TRUST STRIP ─────────── -->
+<section class="trust-strip">
+  <div class="container trust-strip-inner">
+    <div class="label">As featured in</div>
+    <div class="trust-logos">
+      <span>Above the Law</span>
+      <span class="pipe"></span>
+      <span>Law360</span>
+      <span class="pipe"></span>
+      <span>The American Lawyer</span>
+      <span class="pipe"></span>
+      <span>Legal Tech News</span>
+      <span class="pipe"></span>
+      <span>Bloomberg Law</span>
+    </div>
+  </div>
+</section>
+
+<!-- ─────────── SMARTER WAY ─────────── -->
+<section class="smarter" data-screen-label="Smarter Way">
+  <div class="container smarter-grid">
+    <div class="smarter-photos">
+      <div class="p1"></div>
+      <div class="p2"></div>
+      <div class="p3"></div>
+      <div class="smarter-stat">
+        <div class="num">5,000+</div>
+        <div class="label">CLIENTS MATCHED WITH ATTORNEYS</div>
+      </div>
+    </div>
+    <div>
+      <span class="eyebrow">About Taylor Made Law</span>
+      <h2 class="display" style="font-size:clamp(40px,4.6vw,60px); margin: 18px 0 22px;">The smarter way to find qualified legal help near you.</h2>
+      <p class="body-lg">Unlike legal directories that simply list attorneys, Taylor Made Law is an independent legal referral service. We analyze your case details, location, and needs to connect you with a top vetted attorney.</p>
+      <div class="smarter-features">
+        <div class="smarter-feature">
+          <h4><span class="ico"><i data-lucide="target"></i></span> Matched to Your Exact Case and Location</h4>
+          <p>We hand pick attorneys with verified experience in your specific practice area, in your county or city.</p>
+        </div>
+        <div class="smarter-feature">
+          <h4><span class="ico"><i data-lucide="shield-check"></i></span> Independently Vetted Attorneys Only</h4>
+          <p>Every lawyer in our network has cleared our credentialing and vetting process.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─────────── PRACTICE AREAS (purple) ─────────── -->
+<section class="pa-section" data-screen-label="Practice Areas">
+  <div class="container">
+    <div class="section-head centered" style="text-align:center; margin: 0 auto;">
+      <span class="eyebrow centered no-rule" style="display:inline-flex;">Practice Areas</span>
+      <h2>Find a lawyer for your case type.</h2>
+      <p style="margin: 0 auto;">Taylor Made Law matches clients with licensed attorneys across all major practice areas. Select your case below. Each page includes state specific information and typical case timelines.</p>
+    </div>
+    <div class="pa-grid">
+      <article class="pa-card">
+        <div class="ico"><i data-lucide="users"></i></div>
+        <h3>Family Law</h3>
+        <p>Divorce, custody, child support, modifications, prenuptial agreements.</p>
+        <a class="read" href="#">Read more <i data-lucide="arrow-right"></i></a>
+      </article>
+      <article class="pa-card">
+        <div class="ico"><i data-lucide="gavel"></i></div>
+        <h3>Criminal Defense</h3>
+        <p>DUI, felony, misdemeanor, drug charges, expungement, pretrial counsel.</p>
+        <a class="read" href="#">Read more <i data-lucide="arrow-right"></i></a>
+      </article>
+      <article class="pa-card">
+        <div class="ico"><i data-lucide="briefcase"></i></div>
+        <h3>Employment Law</h3>
+        <p>Wrongful termination, discrimination, wage disputes, workplace retaliation.</p>
+        <a class="read" href="#">Read more <i data-lucide="arrow-right"></i></a>
+      </article>
+      <article class="pa-card">
+        <div class="ico"><i data-lucide="home"></i></div>
+        <h3>Personal Injury</h3>
+        <p>Auto, slip and fall, medical malpractice, product liability, premises.</p>
+        <a class="read" href="#">Read more <i data-lucide="arrow-right"></i></a>
+      </article>
+      <article class="pa-card">
+        <div class="ico"><i data-lucide="globe-2"></i></div>
+        <h3>Immigration Law</h3>
+        <p>Visas, green cards, deportation defense, family petitions, asylum.</p>
+        <a class="read" href="#">Read more <i data-lucide="arrow-right"></i></a>
+      </article>
+      <article class="pa-card all">
+        <div class="ico"><i data-lucide="grid-3x3"></i></div>
+        <div>
+          <h3>All practice areas</h3>
+          <p>Estate planning, business law, real estate, IP, tax, bankruptcy, more.</p>
+        </div>
+        <a class="read" href="#">Browse all services <i data-lucide="arrow-right"></i></a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ─────────── THE NETWORK / PRODUCT STORY ─────────── -->
+<section class="network" data-screen-label="The Network">
+  <div class="container">
+    <div class="section-head" style="max-width: 760px;">
+      <span class="eyebrow">The Lawyer Portal</span>
+      <h2>Behind every match, a platform built <em>for lawyers.</em></h2>
+      <p>The reason we match clients so well? Our attorneys are connected. Through the Lawyer Portal they exchange vetted cases, build communities of practice, refer clients to the right specialist, and message each other directly. Stronger network, better fit, every time.</p>
+    </div>
+
+    <div class="network-grid three">
+
+      <!-- BIG HERO: Case Exchange dashboard -->
+      <div class="network-card full network-hero">
+        <div class="copy">
+          <span class="eyebrow" style="color: var(--tml-mocha-mousse-light);">Case Exchange</span>
+          <h3>Pre-screened cases, <em>tailored to your practice.</em></h3>
+          <p>Browse cases vetted by the TML team and matched to your jurisdiction, practice areas, and capacity. No bidding wars, no lead-broker tactics, no surprises.</p>
+          <ul class="features">
+            <li><span class="ck"><i data-lucide="check"></i></span> Filter by PA &amp; jurisdiction</li>
+            <li><span class="ck"><i data-lucide="check"></i></span> Verified intake &amp; documents</li>
+            <li><span class="ck"><i data-lucide="check"></i></span> Transparent referral fees</li>
+            <li><span class="ck"><i data-lucide="check"></i></span> One click to accept the case</li>
+          </ul>
+        </div>
+        <div class="nh-dash">
+          <div class="dash-top">
+            <span class="pill active">All cases</span>
+            <span class="pill">My PAs</span>
+            <span class="pill">Saved</span>
+            <span class="spacer"></span>
+            <span class="search"><i data-lucide="search"></i> Search 142 open cases</span>
+          </div>
+          <div class="dash-grid">
+            <div class="case-list">
+              <div class="mock-case">
+                <div class="ico-wrap"><i data-lucide="car"></i></div>
+                <div class="info">
+                  <div class="pa-tag">Personal Injury</div>
+                  <div class="title">MVA, Disputed Liability</div>
+                  <div class="meta">Phoenix, AZ · Filed 2 hours ago</div>
+                </div>
+                <div class="right">
+                  <span class="price">$48k</span>
+                  <span class="badge">Trending</span>
+                </div>
+              </div>
+              <div class="mock-case">
+                <div class="ico-wrap"><i data-lucide="briefcase"></i></div>
+                <div class="info">
+                  <div class="pa-tag">Employment</div>
+                  <div class="title">Wrongful Termination</div>
+                  <div class="meta">Brooklyn, NY · Filed yesterday</div>
+                </div>
+                <div class="right">
+                  <span class="price">$22k</span>
+                  <span class="badge green">New</span>
+                </div>
+              </div>
+              <div class="mock-case">
+                <div class="ico-wrap"><i data-lucide="heart-pulse"></i></div>
+                <div class="info">
+                  <div class="pa-tag">Med Mal</div>
+                  <div class="title">Surgical Negligence</div>
+                  <div class="meta">Austin, TX · Filed 3 days ago</div>
+                </div>
+                <div class="right">
+                  <span class="price">$180k</span>
+                  <span class="badge purple">High Value</span>
+                </div>
+              </div>
+              <div class="mock-case">
+                <div class="ico-wrap"><i data-lucide="home"></i></div>
+                <div class="info">
+                  <div class="pa-tag">Premises</div>
+                  <div class="title">Slip &amp; Fall, Retail</div>
+                  <div class="meta">Chicago, IL · Filed today</div>
+                </div>
+                <div class="right">
+                  <span class="price">$35k</span>
+                  <span class="badge green">New</span>
+                </div>
+              </div>
+            </div>
+            <div>
+              <div class="stat-grid">
+                <div class="stat-card purple">
+                  <div class="lab">Open Cases</div>
+                  <div class="val">142</div>
+                  <div class="delta">+12 today</div>
+                </div>
+                <div class="stat-card">
+                  <div class="lab">Your Match</div>
+                  <div class="val">28</div>
+                  <div class="delta">+4 today</div>
+                </div>
+              </div>
+              <div class="feed-card">
+                <h6>Recent Activity</h6>
+                <div class="feed-row">
+                  <div class="av">JB</div>
+                  <div class="who"><strong>Jason Brody</strong> accepted MVA case</div>
+                  <div class="time">2m</div>
+                </div>
+                <div class="feed-row">
+                  <div class="av" style="background:#6a2771;">RC</div>
+                  <div class="who"><strong>Rebecca Chen</strong> posted in Trial Lawyers</div>
+                  <div class="time">14m</div>
+                </div>
+                <div class="feed-row">
+                  <div class="av" style="background:#993333;">DH</div>
+                  <div class="who"><strong>David Hernandez</strong> referred a case to you</div>
+                  <div class="time">1h</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Circles -->
+      <div class="network-card">
+        <div class="nc-body">
+          <div class="ico"><i data-lucide="users-round"></i></div>
+          <h3>Circles</h3>
+          <p>Private communities of practice. Trade strategies, vetted experts, and post-trial debriefs with the lawyers who know your work.</p>
+        </div>
+        <div class="nc-stage">
+          <div class="mock-circles">
+            <div class="mock-circle-row">
+              <div class="seal">PI</div>
+              <div class="body">
+                <div class="nm">Plaintiff PI, West Coast</div>
+                <div class="meta"><span>247 members</span><span class="dot"></span><span>32 active today</span></div>
+              </div>
+              <div class="avs">
+                <span class="av">JB</span>
+                <span class="av">SM</span>
+                <span class="av">RC</span>
+                <span class="av more">+9</span>
+              </div>
+            </div>
+            <div class="mock-circle-row alt">
+              <div class="seal">FL</div>
+              <div class="body">
+                <div class="nm">Family Law, Texas Bar</div>
+                <div class="meta"><span>92 members</span><span class="dot"></span><span>New thread</span></div>
+              </div>
+              <div class="avs">
+                <span class="av">DH</span>
+                <span class="av">EA</span>
+                <span class="av more">+7</span>
+              </div>
+            </div>
+            <div class="mock-circle-row cherry">
+              <div class="seal">CD</div>
+              <div class="body">
+                <div class="nm">Federal Criminal Defense</div>
+                <div class="meta"><span>168 members</span><span class="dot"></span><span>5 trials this month</span></div>
+              </div>
+              <div class="avs">
+                <span class="av">LK</span>
+                <span class="av">MT</span>
+                <span class="av more">+5</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Referrals -->
+      <div class="network-card">
+        <div class="nc-body">
+          <div class="ico"><i data-lucide="git-branch"></i></div>
+          <h3>Referral Tracker</h3>
+          <p>Send and receive referrals across the network. Track every case from intake to settlement, with fees split exactly as you agreed.</p>
+        </div>
+        <div class="nc-stage">
+          <div class="mock-pipe">
+            <div class="col">
+              <div class="col-head"><span class="nm">Intake</span><span class="ct">4</span></div>
+              <div class="chip"><div class="nm">B. Walker</div><div class="pa">Premises</div><div class="val">$28k est.</div></div>
+              <div class="chip"><div class="nm">A. Romero</div><div class="pa">PI · MVA</div><div class="val">$42k est.</div></div>
+            </div>
+            <div class="col">
+              <div class="col-head"><span class="nm">Engaged</span><span class="ct">7</span></div>
+              <div class="chip"><div class="nm">M. Patel</div><div class="pa">Employment</div><div class="val">$18k est.</div></div>
+              <div class="chip"><div class="nm">K. Doan</div><div class="pa">Med Mal</div><div class="val">$220k</div></div>
+            </div>
+            <div class="col">
+              <div class="col-head"><span class="nm">In Suit</span><span class="ct">3</span></div>
+              <div class="chip"><div class="nm">R. Cole</div><div class="pa">PI · Bike</div><div class="val">$95k</div></div>
+            </div>
+            <div class="col won">
+              <div class="col-head"><span class="nm">Settled</span><span class="ct">12</span></div>
+              <div class="chip"><div class="nm">L. Khoury</div><div class="pa">PI · MVA</div><div class="val">$148k</div></div>
+              <div class="chip"><div class="nm">T. Singh</div><div class="pa">Premises</div><div class="val">$62k</div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Direct Messaging -->
+      <div class="network-card">
+        <div class="nc-body">
+          <div class="ico"><i data-lucide="message-circle"></i></div>
+          <h3>Direct Messaging</h3>
+          <p>Hand off a case, ask co-counsel for a read on a motion, or coordinate witnesses, without leaving the platform.</p>
+        </div>
+        <div class="nc-stage dark">
+          <div class="nc-tabs">
+            <span>All</span>
+            <span class="active">Referrals</span>
+            <span>Circles</span>
+          </div>
+          <div class="mock-dm">
+            <div class="dm-row">
+              <div class="av">SM</div>
+              <div class="bub">
+                <div class="who">Sarah Marquez · Family Law</div>
+                Hey, I'm at capacity for this quarter. Would you take a custody modification in Brooklyn? Looks straightforward.
+              </div>
+            </div>
+            <div class="dm-row me">
+              <div class="av">JB</div>
+              <div class="bub">
+                Yes, send it over. Bandwidth opens Monday.
+              </div>
+            </div>
+            <div class="dm-row">
+              <div class="av">SM</div>
+              <div class="bub">
+                Perfect. Sending the intake now.
+                <div class="dm-attach">
+                  <i data-lucide="file-text"></i>
+                  <span class="nm">Romero_Intake_Custody.pdf</span>
+                  <span style="opacity:0.7;">· 2.4 MB</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <div style="margin-top: 56px; display: flex; align-items: center; justify-content: center; gap: 14px; flex-wrap: wrap;">
+      <a class="btn btn-primary btn-lg" href="#">Apply to the Network <i data-lucide="arrow-right" class="icon icon-right"></i></a>
+      <a class="btn btn-outline btn-lg" href="#">Tour the Platform</a>
+    </div>
+  </div>
+</section>
+
+<!-- ─────────── HOW IT WORKS ─────────── -->
+<section class="how" data-screen-label="How It Works">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">How It Works</span>
+      <h2>Get matched with a lawyer. <em>Free.</em> No obligation.</h2>
+      <p>Your first consultation with any matched attorney is always free. Taylor Made Law does not charge clients for the matching service. Our service is funded through attorney participation fees, disclosed in our Referral Disclosure.</p>
+    </div>
+    <div class="how-grid">
+      <div class="how-step">
+        <div class="num">STEP 01</div>
+        <div class="ico"><i data-lucide="clipboard-list"></i></div>
+        <h3>Book an Appointment</h3>
+        <p>Select a personal consult with our team today. Five minutes to apply, no obligation to engage.</p>
+      </div>
+      <div class="how-step">
+        <div class="num">STEP 02</div>
+        <div class="ico"><i data-lucide="calendar-clock"></i></div>
+        <h3>Get Your Schedule</h3>
+        <p>View and manage your upcoming appointments, lawyer reviews, and case timelines easily.</p>
+      </div>
+      <div class="how-step">
+        <div class="num">STEP 03</div>
+        <div class="ico"><i data-lucide="user-check"></i></div>
+        <h3>Get Fitted With Your Lawyer</h3>
+        <p>Connect with our local expert for personalized advice and support, tailored to your case.</p>
+      </div>
+      <div class="how-step">
+        <div class="num">STEP 04</div>
+        <div class="ico"><i data-lucide="circle-check-big"></i></div>
+        <h3>Your Problem Solved</h3>
+        <p>Get back to a state of mind, free knowing legal experts have your concerns covered.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─────────── WHY CHOOSE US ─────────── -->
+<section class="why" data-screen-label="Why Choose Us">
+  <div class="container why-grid">
+    <div>
+      <span class="eyebrow">Why Choose Us</span>
+      <h2>We are committed to take care of clients <em>seriously.</em></h2>
+      <p class="lede">Taylor Made Law's content and attorney matching standards are overseen by licensed legal professionals with experience across multiple practice areas.</p>
+      <div class="why-stats">
+        <div class="why-stat" style="display:flex; align-items:center; gap:18px;">
+          <div class="ring">
+            <div class="inner">
+              <div class="num">92<span class="pct">%</span></div>
+            </div>
+          </div>
+          <div class="label-row">
+            <div class="nm">Clients Satisfied</div>
+            <div class="sub">Post match survey, 2024 cohort</div>
+          </div>
+        </div>
+        <div class="why-stat" style="display:flex; align-items:center; gap:18px;">
+          <div class="ring" style="border-top-color: var(--tml-cherry-red); border-right-color: var(--tml-cherry-red);">
+            <div class="inner">
+              <div class="num">96<span class="pct">%</span></div>
+            </div>
+          </div>
+          <div class="label-row">
+            <div class="nm">Case Success</div>
+            <div class="sub">Resolved or actively settled</div>
+          </div>
+        </div>
+      </div>
+      <ul class="why-checks">
+        <li><span class="ck"><i data-lucide="check"></i></span> Expert Legal Services</li>
+        <li><span class="ck"><i data-lucide="check"></i></span> Quality Representation</li>
+        <li><span class="ck"><i data-lucide="check"></i></span> Lawyers with Experience</li>
+        <li><span class="ck"><i data-lucide="check"></i></span> Attentive Fitting</li>
+      </ul>
+      <a class="btn btn-cherry btn-lg" href="#">Get Fitted <i data-lucide="arrow-right" class="icon icon-right"></i></a>
+    </div>
+    <div class="why-right">
+      <div class="concierge-frame">
+        <div class="concierge-photo">
+          <img src="https://images.unsplash.com/photo-1593030103066-0093718efeb9?auto=format&fit=crop&w=1000&q=80" alt="A tailor's hands working with bespoke suit fabric — Taylor Made Law" />
+        </div>
+        <div class="concierge-tag">
+          <div class="label">The Concierge</div>
+          <div class="sub">White glove service. Bespoke matches.</div>
+        </div>
+        <div class="concierge-quote">
+          Justice without service is just an empty robe.
+          <cite>— Taylor Made Law</cite>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─────────── CITIES ─────────── -->
+<section class="cities" data-screen-label="Cities">
+  <div class="container">
+    <div class="section-head" style="text-align:center; margin: 0 auto;">
+      <span class="eyebrow centered no-rule">Case Studies</span>
+      <h2>Find a lawyer in your city.</h2>
+      <p style="margin: 0 auto;">Taylor Made Law connects clients with qualified attorneys across the United States. We serve major metro areas including:</p>
+    </div>
+    <div class="cities-grid">
+      <a href="#" class="city-card c1 tall">
+        <div class="pa-tag">128 lawyers</div>
+        <h4>Los Angeles</h4>
+        <div class="ct">CA · 9 practice areas</div>
+      </a>
+      <a href="#" class="city-card c2">
+        <div class="pa-tag">96 lawyers</div>
+        <h4>New York</h4>
+        <div class="ct">NY · 12 practice areas</div>
+      </a>
+      <a href="#" class="city-card c3">
+        <div class="pa-tag">74 lawyers</div>
+        <h4>Chicago</h4>
+        <div class="ct">IL · 8 practice areas</div>
+      </a>
+      <a href="#" class="city-card c4">
+        <div class="pa-tag">61 lawyers</div>
+        <h4>Houston</h4>
+        <div class="ct">TX · 7 practice areas</div>
+      </a>
+      <a href="#" class="city-card c5">
+        <div class="pa-tag">52 lawyers</div>
+        <h4>Phoenix</h4>
+        <div class="ct">AZ · 6 practice areas</div>
+      </a>
+      <a href="#" class="city-card c6">
+        <div class="pa-tag">48 lawyers</div>
+        <h4>Atlanta</h4>
+        <div class="ct">GA · 7 practice areas</div>
+      </a>
+      <a href="#" class="city-card cta">
+        <h4>Not seeing your city?</h4>
+        <p>We serve 50+ metro areas across the country, with attorneys vetted in all 50 states.</p>
+        <span class="btn btn-mocha" style="padding: 10px 18px; font-size: 13px;">View all cities <i data-lucide="arrow-right" class="icon icon-right"></i></span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ─────────── TESTIMONIALS ─────────── -->
+<section class="testi" data-screen-label="Testimonials">
+  <div class="container">
+    <div class="section-head" style="max-width: 720px;">
+      <span class="eyebrow">Testimonials</span>
+      <h2 style="font-family: var(--font-display); font-size: clamp(40px,4.4vw,56px); letter-spacing:-0.022em; line-height: 1.02; margin: 14px 0 12px;">What our clients say about us.</h2>
+      <p>Client testimonials from real legal matches, plus what their assigned attorneys had to say about the service experience.</p>
+    </div>
+    <div class="testi-grid">
+      <article class="testi-card featured">
+        <div class="qmark">"</div>
+        <blockquote>The intake was already done. The case fit my practice. I signed the client the same week. That has never once happened with a lead broker.</blockquote>
+        <cite>
+          <div class="av">RC</div>
+          <div class="who">
+            <strong>Rebecca Chen</strong>
+            <span>Personal Injury · Chen Law Group, Phoenix AZ</span>
+          </div>
+        </cite>
+      </article>
+      <article class="testi-card">
+        <div class="qmark">"</div>
+        <blockquote>Attorney was attentive and let me ask whatever I needed. Taylor Made Law matched me with someone carrying a heavier docket than mine. Every Q&amp;A made sense for my situation.</blockquote>
+        <cite>
+          <div class="av">JB</div>
+          <div class="who">
+            <strong>James R.</strong>
+            <span>Client · Employment</span>
+          </div>
+        </cite>
+      </article>
+      <article class="testi-card">
+        <div class="qmark">"</div>
+        <blockquote>Attorney was excellent. I how was clear and helpful to me. I appreciated the process he laid out, and never once felt like I was in the dark on something I represented.</blockquote>
+        <cite>
+          <div class="av" style="background:#6a2771;">MT</div>
+          <div class="who">
+            <strong>Maria T.</strong>
+            <span>Client · Family Law</span>
+          </div>
+        </cite>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ─────────── FINAL CTA ─────────── -->
+<section class="final-cta" data-screen-label="Final CTA">
+  <div class="container final-cta-inner">
+    <span class="eyebrow centered no-rule" style="color: var(--tml-mocha-mousse-light);">Ready When You Are</span>
+    <h2>Get matched with the right lawyer. <em>Right now.</em></h2>
+    <p>Don't settle for the first lawyer you find. Let Taylor Made Law find the attorney who is truly fitted to your case. Over 5,000 successful legal referrals and growing.</p>
+    <div class="final-cta-actions">
+      <a class="btn btn-cherry btn-lg" href="#">Get Fitted <i data-lucide="arrow-right" class="icon icon-right"></i></a>
+      <a class="btn btn-outline-cream btn-lg" href="#">For Lawyers</a>
+    </div>
+  </div>
+</section>
+
+<!-- ─────────── BLOG ─────────── -->
+<section class="blog" data-screen-label="Blog">
+  <div class="container">
+    <div class="blog-head">
+      <div>
+        <span class="eyebrow">Our Blog</span>
+        <h2>Latest news and articles.</h2>
+      </div>
+      <div class="right">
+        <p>Notes on the law, insights, opinions, and helpful resources from our team through our blog articles and featured content.</p>
+        <a class="btn btn-outline" href="#">View all articles <i data-lucide="arrow-right" class="icon icon-right"></i></a>
+      </div>
+    </div>
+    <div class="blog-grid">
+      <article class="blog-card feature">
+        <div class="image b1"></div>
+        <div class="body">
+          <div class="pa-tag">Building a Practice</div>
+          <h3>How to vet a referral network. The five questions every attorney should ask before signing on.</h3>
+          <p>The market is full of lead broker platforms that pay to play. Here's how to tell the bespoke programs from the bidding wars, and what to ask before you commit.</p>
+          <div class="meta"><span>By the TML Concierge</span><span class="dot"></span><span>8 min read</span><span class="dot"></span><span>For Lawyers</span></div>
+        </div>
+      </article>
+      <article class="blog-card">
+        <div class="image" style="background-image: url('https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=900&q=80');"></div>
+        <div class="body">
+          <div class="pa-tag">Personal Injury</div>
+          <h3>Three ways disputed liability cases settle faster.</h3>
+          <p>What expert witnesses look for in the police report, and why it matters in pre litigation.</p>
+          <div class="meta"><span>5 min read</span></div>
+        </div>
+      </article>
+      <article class="blog-card">
+        <div class="image" style="background-image: url('https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=900&q=80');"></div>
+        <div class="body">
+          <div class="pa-tag">Family Law</div>
+          <h3>Interstate custody. A primer for the modern family.</h3>
+          <p>UCCJEA in plain English, and the four scenarios that come up over and over.</p>
+          <div class="meta"><span>6 min read</span></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ─────────── FOOTER ─────────── -->
+<footer class="footer" data-screen-label="Footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <img src="assets/logos/horizontal-cream.png" alt="Taylor Made Law" />
+        <p>Taylor Made Law connects you with vetted, licensed attorneys across all 50 states. Your digital tailor for a better legal fit.</p>
+      </div>
+      <div>
+        <h5>For Clients</h5>
+        <ul>
+          <li><a href="#">Find a Lawyer</a></li>
+          <li><a href="#">How it Works</a></li>
+          <li><a href="#">Submit a Case</a></li>
+          <li><a href="#">Practice Areas</a></li>
+          <li><a href="#">Testimonials</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>For Lawyers</h5>
+        <ul>
+          <li><a href="#">Apply to the Network</a></li>
+          <li><a href="#">Case Exchange</a></li>
+          <li><a href="#">Circles</a></li>
+          <li><a href="#">Referral Tracker</a></li>
+          <li><a href="#">Sign In</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Company</h5>
+        <ul>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Press</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Blog</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+      <div class="newsletter">
+        <h5>Newsletter</h5>
+        <p>Monthly notes on the network, case strategy, and product updates. No noise.</p>
+        <form class="field" onsubmit="return false;">
+          <input type="email" placeholder="your@email.com" />
+          <button type="submit">Subscribe <i data-lucide="arrow-right" style="width:12px;height:12px;"></i></button>
+        </form>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Taylor Made Law. All rights reserved. Privacy · Terms · Attorney Code of Conduct</span>
+      <div class="socials">
+        <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M13.5 21v-7.5h2.5l.5-3.2h-3V8.3c0-.9.3-1.6 1.6-1.6H17V3.9c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.5H8.2v3.2h2.6V21h2.7z"/></svg></a>
+        <a href="#" aria-label="X"><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M17.5 3h3l-6.6 7.5L22 21h-6l-4.7-6.2L5.9 21H3l7-8L2.4 3h6.2l4.3 5.7L17.5 3zm-2.1 16h1.7L8.8 4.9H7L15.4 19z"/></svg></a>
+        <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.9" fill="currentColor"/></svg></a>
+        <a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M6.1 8.5h-3V21h3V8.5zM4.6 3a1.7 1.7 0 100 3.4 1.7 1.7 0 000-3.4zM21 14.4c0-3-1.6-4.4-3.8-4.4-1.8 0-2.6 1-3 1.7V8.5h-3V21h3v-6.7c0-.3 0-.6.1-.8.2-.6.8-1.3 1.8-1.3 1.3 0 1.8 1 1.8 2.4V21h3v-6.6z"/></svg></a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+
+</body>
+</html>

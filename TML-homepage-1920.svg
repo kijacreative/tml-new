@@ -1,0 +1,212 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+  width="1920" height="9012" viewBox="0 0 1920 9012">
+  <title>Taylor Made Law — Homepage (1920px, editable)</title>
+  <defs>
+    <style type="text/css"><![CDATA[
+      @import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@400;500;600;700;800&display=swap');
+    ]]></style>
+  </defs>
+  <!-- 00 — Nav -->
+<rect x="0" y="0" width="1920" height="44" fill="#993333"/>
+<text x="352" y="28" font-family="Inter, sans-serif" font-size="12.5" fill="#ffffff">Tailored legal matches — bespoke representation for every case.</text>
+<text x="1568" y="28" font-family="Inter, sans-serif" font-size="12.5" fill="#ffffff">(800) 555-1234</text>
+<rect x="0" y="44" width="1920" height="88" fill="#3a164d"/>
+<text x="352" y="96" font-family="DM Serif Display, sans-serif" font-size="22" fill="#f5efe2" font-weight="700">Taylor Made Law</text>
+<text x="600" y="96" font-family="Inter, sans-serif" font-size="14.5" fill="#f5efe2" font-weight="700">Find a Lawyer</text>
+<text x="730" y="96" font-family="Inter, sans-serif" font-size="14.5" fill="#f5efe2" font-weight="700">Practice Areas</text>
+<text x="860" y="96" font-family="Inter, sans-serif" font-size="14.5" fill="#f5efe2" font-weight="700">How It Works</text>
+<text x="990" y="96" font-family="Inter, sans-serif" font-size="14.5" fill="#f5efe2" font-weight="700">Resources</text>
+<text x="1120" y="96" font-family="Inter, sans-serif" font-size="14.5" fill="#f5efe2" font-weight="700">About</text>
+<rect x="1400" y="72" width="150" height="44" fill="#993333" rx="22"/>
+<text x="1475" y="102" font-family="Inter, sans-serif" font-size="14.5" fill="#ffffff" font-weight="700" text-anchor="middle">Get Fitted</text>
+<rect x="0" y="0" width="1920" height="132" fill="none" stroke="#6a2771" stroke-width="1" stroke-dasharray="6 4" opacity="0.25" data-artboard="00 — Nav"/>
+<!-- 01 — Hero -->
+<image x="0" y="132" width="1920" height="980" href="assets/export/hero-still.jpg" preserveAspectRatio="xMidYMid slice"/>
+<rect x="0" y="132" width="1920" height="980" fill="#3a164d" opacity="0.55"/>
+<rect x="0" y="132" width="1248" height="980" fill="#1a1024" opacity="0.35"/>
+<rect x="352" y="338" width="28" height="1" fill="#a47864"/><text x="392" y="346" font-family="Inter, sans-serif" font-size="12" fill="#a47864" font-weight="700" letter-spacing="0.18em">A PRIVATE LEGAL MARKETPLACE</text>
+<text x="352" y="452" font-family="DM Serif Display, sans-serif" font-size="88" fill="#f5efe2">Find the right lawyer near you.</text>
+<text x="352" y="552" font-family="Inter, sans-serif" font-size="19.5" fill="#f5efe2">Taylor Made Law is the smarter way to find a personal injury lawyer, car accident attorney, criminal defense lawyer, or any legal expert you need, matched to your exact case, location, and budget.</text>
+<rect x="352" y="652" width="200" height="56" fill="#993333" rx="28"/>
+<text x="452" y="687" font-family="Inter, sans-serif" font-size="16" fill="#ffffff" font-weight="700" text-anchor="middle">Get Fitted</text>
+<rect x="570" y="652" width="240" height="56" fill="none" rx="28" stroke="#f5efe2" stroke-width="1.5"/>
+<text x="690" y="687" font-family="Inter, sans-serif" font-size="16" fill="#f5efe2" font-weight="700" text-anchor="middle">See How It Works</text>
+<image x="352" y="752" width="72" height="72" href="assets/export/avatar-1.jpg" preserveAspectRatio="xMidYMid meet" clip-path="inset(0 round 36px)"/>
+<image x="380" y="752" width="72" height="72" href="assets/export/avatar-2.jpg" preserveAspectRatio="xMidYMid meet" clip-path="inset(0 round 36px)"/>
+<image x="408" y="752" width="72" height="72" href="assets/export/avatar-3.jpg" preserveAspectRatio="xMidYMid meet" clip-path="inset(0 round 36px)"/>
+<image x="436" y="752" width="72" height="72" href="assets/export/avatar-4.jpg" preserveAspectRatio="xMidYMid meet" clip-path="inset(0 round 36px)"/>
+<text x="490" y="792" font-family="Inter, sans-serif" font-size="13" fill="#c49b8a" font-weight="700">★★★★★ 4.9 / 5</text>
+<text x="490" y="814" font-family="Inter, sans-serif" font-size="13" fill="#f5efe2">Trusted by 5,000+ clients matched with vetted attorneys</text>
+<rect x="0" y="132" width="1920" height="980" fill="none" stroke="#6a2771" stroke-width="1" stroke-dasharray="6 4" opacity="0.25" data-artboard="01 — Hero"/>
+<!-- 02 — Trust Strip -->
+<rect x="0" y="1112" width="1920" height="100" fill="#faf8f5"/>
+<text x="352" y="1167" font-family="Inter, sans-serif" font-size="12" fill="#6f6e74" font-weight="700" letter-spacing="0.16em">AS FEATURED IN</text>
+<text x="600" y="1167" font-family="DM Serif Display, sans-serif" font-size="24" fill="#6f6e74">Above the Law  ·  Law360  ·  The American Lawyer  ·  Legal Tech News  ·  Bloomberg Law</text>
+<rect x="0" y="1112" width="1920" height="100" fill="none" stroke="#6a2771" stroke-width="1" stroke-dasharray="6 4" opacity="0.25" data-artboard="02 — Trust Strip"/>
+<!-- 03 — Smarter Way -->
+<rect x="0" y="1212" width="1920" height="820" fill="#faf8f5"/>
+<image x="320" y="1332" width="520" height="560" href="assets/export/smarter-p1.jpg" preserveAspectRatio="xMidYMid meet" clip-path="inset(0 round 20px)"/>
+<image x="860" y="1332" width="360" height="260" href="assets/export/smarter-p2.jpg" preserveAspectRatio="xMidYMid meet" clip-path="inset(0 round 20px)"/>
+<image x="860" y="1612" width="360" height="280" href="assets/export/smarter-p3.jpg" preserveAspectRatio="xMidYMid meet" clip-path="inset(0 round 20px)"/>
+<rect x="300" y="1712" width="240" height="120" fill="#993333" rx="20"/>
+<text x="400" y="1772" font-family="DM Serif Display, sans-serif" font-size="56" fill="#f5efe2" text-anchor="middle">5,000+</text>
+<text x="400" y="1812" font-family="Inter, sans-serif" font-size="11" fill="#f5efe2" text-anchor="middle" letter-spacing="0.04em">CLIENTS MATCHED</text>
+<rect x="960" y="1358" width="28" height="1" fill="#a47864"/><text x="1000" y="1366" font-family="Inter, sans-serif" font-size="12" fill="#a47864" font-weight="700" letter-spacing="0.18em">ABOUT TAYLOR MADE LAW</text>
+<text x="960" y="1432" font-family="DM Serif Display, sans-serif" font-size="56" fill="#1a1024">The smarter way to find qualified legal help near you.</text>
+<text x="960" y="1512" font-family="Inter, sans-serif" font-size="19" fill="#4c4b50">Unlike legal directories that simply list attorneys, Taylor Made Law is an independent legal referral service. We analyze your case details, location, and needs to connect you with a top vetted attorney.</text>
+<text x="960" y="1632" font-family="Inter, sans-serif" font-size="17" fill="#1a1024" font-weight="700">Matched to Your Exact Case and Location</text>
+<text x="960" y="1662" font-family="Inter, sans-serif" font-size="14.5" fill="#4c4b50">We hand pick attorneys with verified experience in your specific practice area.</text>
+<text x="960" y="1732" font-family="Inter, sans-serif" font-size="17" fill="#1a1024" font-weight="700">Independently Vetted Attorneys Only</text>
+<text x="960" y="1762" font-family="Inter, sans-serif" font-size="14.5" fill="#4c4b50">Every lawyer in our network has cleared our credentialing process.</text>
+<rect x="0" y="1212" width="1920" height="820" fill="none" stroke="#6a2771" stroke-width="1" stroke-dasharray="6 4" opacity="0.25" data-artboard="03 — Smarter Way"/>
+<!-- 04 — Practice Areas -->
+<rect x="0" y="2032" width="1920" height="920" fill="#3a164d"/>
+<rect x="880" y="2118" width="28" height="1" fill="#a47864"/><text x="920" y="2126" font-family="Inter, sans-serif" font-size="12" fill="#a47864" font-weight="700" letter-spacing="0.18em">PRACTICE AREAS</text>
+<text x="960" y="2192" font-family="DM Serif Display, sans-serif" font-size="64" fill="#f5efe2" text-anchor="middle">Find a lawyer for your case type.</text>
+<text x="960" y="2272" font-family="Inter, sans-serif" font-size="19" fill="#f5efe2" text-anchor="middle">Taylor Made Law matches clients with licensed attorneys across all major practice areas.</text>
+<rect x="320" y="2332" width="400" height="220" fill="#ffffff" rx="20" opacity="1"/>
+<text x="348" y="2392" font-family="DM Serif Display, sans-serif" font-size="28" fill="#1a1024">Family Law</text>
+<text x="348" y="2432" font-family="Inter, sans-serif" font-size="14" fill="#4c4b50">Divorce, custody, child support, modifications.</text>
+<text x="348" y="2512" font-family="Inter, sans-serif" font-size="13" fill="#3a164d" font-weight="700">Read more →</text>
+<rect x="740" y="2332" width="400" height="220" fill="#ffffff" rx="20" opacity="1"/>
+<text x="768" y="2392" font-family="DM Serif Display, sans-serif" font-size="28" fill="#1a1024">Criminal Defense</text>
+<text x="768" y="2432" font-family="Inter, sans-serif" font-size="14" fill="#4c4b50">DUI, felony, misdemeanor, drug charges.</text>
+<text x="768" y="2512" font-family="Inter, sans-serif" font-size="13" fill="#3a164d" font-weight="700">Read more →</text>
+<rect x="1160" y="2332" width="400" height="220" fill="#ffffff" rx="20" opacity="1"/>
+<text x="1188" y="2392" font-family="DM Serif Display, sans-serif" font-size="28" fill="#1a1024">Employment Law</text>
+<text x="1188" y="2432" font-family="Inter, sans-serif" font-size="14" fill="#4c4b50">Wrongful termination, discrimination, wage disputes.</text>
+<text x="1188" y="2512" font-family="Inter, sans-serif" font-size="13" fill="#3a164d" font-weight="700">Read more →</text>
+<rect x="320" y="2572" width="400" height="220" fill="#ffffff" rx="20" opacity="1"/>
+<text x="348" y="2632" font-family="DM Serif Display, sans-serif" font-size="28" fill="#1a1024">Personal Injury</text>
+<text x="348" y="2672" font-family="Inter, sans-serif" font-size="14" fill="#4c4b50">Auto, slip and fall, medical malpractice.</text>
+<text x="348" y="2752" font-family="Inter, sans-serif" font-size="13" fill="#3a164d" font-weight="700">Read more →</text>
+<rect x="740" y="2572" width="400" height="220" fill="#ffffff" rx="20" opacity="1"/>
+<text x="768" y="2632" font-family="DM Serif Display, sans-serif" font-size="28" fill="#1a1024">Immigration Law</text>
+<text x="768" y="2672" font-family="Inter, sans-serif" font-size="14" fill="#4c4b50">Visas, green cards, deportation defense.</text>
+<text x="768" y="2752" font-family="Inter, sans-serif" font-size="13" fill="#3a164d" font-weight="700">Read more →</text>
+<rect x="1160" y="2572" width="400" height="220" fill="#6a2771" rx="20" stroke="#f5efe2" stroke-width="1" opacity="0.25"/>
+<text x="1188" y="2632" font-family="DM Serif Display, sans-serif" font-size="28" fill="#f5efe2">All practice areas</text>
+<text x="1188" y="2672" font-family="Inter, sans-serif" font-size="14" fill="#f5efe2">Estate planning, business law, real estate, IP, tax.</text>
+<text x="1188" y="2752" font-family="Inter, sans-serif" font-size="13" fill="#c49b8a" font-weight="700">Read more →</text>
+<rect x="0" y="2032" width="1920" height="920" fill="none" stroke="#6a2771" stroke-width="1" stroke-dasharray="6 4" opacity="0.25" data-artboard="04 — Practice Areas"/>
+<!-- 05 — The Network -->
+<rect x="0" y="2952" width="1920" height="1200" fill="#faf8f5"/>
+<rect x="352" y="3038" width="28" height="1" fill="#a47864"/><text x="392" y="3046" font-family="Inter, sans-serif" font-size="12" fill="#a47864" font-weight="700" letter-spacing="0.18em">THE LAWYER PORTAL</text>
+<text x="352" y="3092" font-family="DM Serif Display, sans-serif" font-size="56" fill="#1a1024">Behind every match, a platform built for lawyers.</text>
+<text x="352" y="3172" font-family="Inter, sans-serif" font-size="19" fill="#4c4b50">Our attorneys exchange vetted cases, build communities of practice, refer clients, and message each other directly.</text>
+<rect x="320" y="3272" width="1280" height="520" fill="#3a164d" rx="28"/>
+<text x="360" y="3352" font-family="Inter, sans-serif" font-size="14" fill="#c49b8a" letter-spacing="0.16em">CASE EXCHANGE</text>
+<text x="360" y="3412" font-family="DM Serif Display, sans-serif" font-size="48" fill="#f5efe2">Pre-screened cases, tailored to your practice.</text>
+<rect x="320" y="3832" width="410" height="260" fill="#ffffff" rx="24" stroke="#e8e2d4" stroke-width="1"/>
+<text x="348" y="3892" font-family="DM Serif Display, sans-serif" font-size="30" fill="#1a1024">Circles</text>
+<rect x="750" y="3832" width="410" height="260" fill="#ffffff" rx="24" stroke="#e8e2d4" stroke-width="1"/>
+<text x="778" y="3892" font-family="DM Serif Display, sans-serif" font-size="30" fill="#1a1024">Referral Tracker</text>
+<rect x="1180" y="3832" width="410" height="260" fill="#ffffff" rx="24" stroke="#e8e2d4" stroke-width="1"/>
+<text x="1208" y="3892" font-family="DM Serif Display, sans-serif" font-size="30" fill="#1a1024">Direct Messaging</text>
+<rect x="0" y="2952" width="1920" height="1200" fill="none" stroke="#6a2771" stroke-width="1" stroke-dasharray="6 4" opacity="0.25" data-artboard="05 — The Network"/>
+<!-- 08 — Cities -->
+<rect x="0" y="4152" width="1920" height="760" fill="#faf8f5"/>
+<rect x="880" y="4238" width="28" height="1" fill="#a47864"/><text x="920" y="4246" font-family="Inter, sans-serif" font-size="12" fill="#a47864" font-weight="700" letter-spacing="0.18em">CASE STUDIES</text>
+<text x="960" y="4312" font-family="DM Serif Display, sans-serif" font-size="56" fill="#1a1024" text-anchor="middle">Find a lawyer in your city.</text>
+<image x="320" y="4412" width="290" height="500" href="assets/export/city-1.jpg" preserveAspectRatio="xMidYMid slice" clip-path="inset(0 round 18px)"/>
+<rect x="320" y="4792" width="290" height="120" fill="#3a164d" opacity="0.75"/>
+<text x="340" y="4862" font-family="DM Serif Display, sans-serif" font-size="24" fill="#ffffff">Los Angeles</text>
+<image x="626" y="4412" width="290" height="220" href="assets/export/city-2.jpg" preserveAspectRatio="xMidYMid slice" clip-path="inset(0 round 18px)"/>
+<rect x="626" y="4512" width="290" height="120" fill="#3a164d" opacity="0.75"/>
+<text x="646" y="4582" font-family="DM Serif Display, sans-serif" font-size="24" fill="#ffffff">New York</text>
+<image x="932" y="4412" width="290" height="220" href="assets/export/city-3.jpg" preserveAspectRatio="xMidYMid slice" clip-path="inset(0 round 18px)"/>
+<rect x="932" y="4512" width="290" height="120" fill="#3a164d" opacity="0.75"/>
+<text x="952" y="4582" font-family="DM Serif Display, sans-serif" font-size="24" fill="#ffffff">Chicago</text>
+<image x="1238" y="4412" width="290" height="220" href="assets/export/city-4.jpg" preserveAspectRatio="xMidYMid slice" clip-path="inset(0 round 18px)"/>
+<rect x="1238" y="4512" width="290" height="120" fill="#3a164d" opacity="0.75"/>
+<text x="1258" y="4582" font-family="DM Serif Display, sans-serif" font-size="24" fill="#ffffff">Houston</text>
+<image x="320" y="4648" width="290" height="220" href="assets/export/city-5.jpg" preserveAspectRatio="xMidYMid slice" clip-path="inset(0 round 18px)"/>
+<rect x="320" y="4748" width="290" height="120" fill="#3a164d" opacity="0.75"/>
+<text x="340" y="4818" font-family="DM Serif Display, sans-serif" font-size="24" fill="#ffffff">Phoenix</text>
+<image x="626" y="4648" width="290" height="220" href="assets/export/city-6.jpg" preserveAspectRatio="xMidYMid slice" clip-path="inset(0 round 18px)"/>
+<rect x="626" y="4748" width="290" height="120" fill="#3a164d" opacity="0.75"/>
+<text x="646" y="4818" font-family="DM Serif Display, sans-serif" font-size="24" fill="#ffffff">Atlanta</text>
+<rect x="0" y="4152" width="1920" height="760" fill="none" stroke="#6a2771" stroke-width="1" stroke-dasharray="6 4" opacity="0.25" data-artboard="08 — Cities"/>
+<!-- 09 — Testimonials -->
+<rect x="0" y="4912" width="1920" height="640" fill="#f5efe2"/>
+<rect x="352" y="4998" width="28" height="1" fill="#a47864"/><text x="392" y="5006" font-family="Inter, sans-serif" font-size="12" fill="#a47864" font-weight="700" letter-spacing="0.18em">TESTIMONIALS</text>
+<text x="352" y="5052" font-family="DM Serif Display, sans-serif" font-size="52" fill="#1a1024">What our clients say about us.</text>
+<rect x="320" y="5172" width="560" height="320" fill="#3a164d" rx="20"/>
+<text x="360" y="5272" font-family="DM Serif Display, sans-serif" font-size="30" fill="#f5efe2">The intake was already done. I signed the client the same week.</text>
+<rect x="910" y="5172" width="340" height="320" fill="#ffffff" rx="20" stroke="#e8e2d4" stroke-width="1"/>
+<text x="940" y="5252" font-family="DM Serif Display, sans-serif" font-size="22" fill="#1a1024">Attorney was attentive and let me ask whatever I needed.</text>
+<rect x="0" y="4912" width="1920" height="640" fill="none" stroke="#6a2771" stroke-width="1" stroke-dasharray="6 4" opacity="0.25" data-artboard="09 — Testimonials"/>
+<!-- 11 — Blog -->
+<rect x="0" y="5552" width="1920" height="700" fill="#faf8f5"/>
+<rect x="352" y="5638" width="28" height="1" fill="#a47864"/><text x="392" y="5646" font-family="Inter, sans-serif" font-size="12" fill="#a47864" font-weight="700" letter-spacing="0.18em">OUR BLOG</text>
+<text x="352" y="5692" font-family="DM Serif Display, sans-serif" font-size="52" fill="#1a1024">Latest news and articles.</text>
+<image x="320" y="5792" width="720" height="400" href="assets/export/blog-feature.jpg" preserveAspectRatio="xMidYMid slice" clip-path="inset(0 round 20px)"/>
+<text x="352" y="6212" font-family="DM Serif Display, sans-serif" font-size="28" fill="#1a1024">How to vet a referral network.</text>
+<rect x="1080" y="5792" width="500" height="190" fill="#ffffff" rx="20" stroke="#e8e2d4" stroke-width="1"/>
+<rect x="1080" y="6002" width="500" height="190" fill="#ffffff" rx="20" stroke="#e8e2d4" stroke-width="1"/>
+<rect x="0" y="5552" width="1920" height="700" fill="none" stroke="#6a2771" stroke-width="1" stroke-dasharray="6 4" opacity="0.25" data-artboard="11 — Blog"/>
+<!-- 06 — How It Works -->
+<rect x="0" y="6252" width="1920" height="640" fill="#faf8f5"/>
+<rect x="352" y="6338" width="28" height="1" fill="#a47864"/><text x="392" y="6346" font-family="Inter, sans-serif" font-size="12" fill="#a47864" font-weight="700" letter-spacing="0.18em">HOW IT WORKS</text>
+<text x="352" y="6392" font-family="DM Serif Display, sans-serif" font-size="56" fill="#1a1024">Get matched with a lawyer. Free. No obligation.</text>
+<rect x="320" y="6532" width="290" height="300" fill="#ffffff" rx="20" stroke="#e8e2d4" stroke-width="1"/>
+<text x="344" y="6572" font-family="Inter, sans-serif" font-size="14" fill="#993333" letter-spacing="0.1em">STEP 01</text>
+<text x="344" y="6632" font-family="DM Serif Display, sans-serif" font-size="23" fill="#1a1024">Book an Appointment</text>
+<text x="344" y="6682" font-family="Inter, sans-serif" font-size="14" fill="#4c4b50">Select a personal consult with our team today.</text>
+<rect x="630" y="6532" width="290" height="300" fill="#ffffff" rx="20" stroke="#e8e2d4" stroke-width="1"/>
+<text x="654" y="6572" font-family="Inter, sans-serif" font-size="14" fill="#993333" letter-spacing="0.1em">STEP 02</text>
+<text x="654" y="6632" font-family="DM Serif Display, sans-serif" font-size="23" fill="#1a1024">Get Your Schedule</text>
+<text x="654" y="6682" font-family="Inter, sans-serif" font-size="14" fill="#4c4b50">View and manage your upcoming appointments easily.</text>
+<rect x="940" y="6532" width="290" height="300" fill="#ffffff" rx="20" stroke="#e8e2d4" stroke-width="1"/>
+<text x="964" y="6572" font-family="Inter, sans-serif" font-size="14" fill="#993333" letter-spacing="0.1em">STEP 03</text>
+<text x="964" y="6632" font-family="DM Serif Display, sans-serif" font-size="23" fill="#1a1024">Get Fitted With Your Lawyer</text>
+<text x="964" y="6682" font-family="Inter, sans-serif" font-size="14" fill="#4c4b50">Connect with our local expert for personalized advice.</text>
+<rect x="1250" y="6532" width="290" height="300" fill="#ffffff" rx="20" stroke="#e8e2d4" stroke-width="1"/>
+<text x="1274" y="6572" font-family="Inter, sans-serif" font-size="14" fill="#993333" letter-spacing="0.1em">STEP 04</text>
+<text x="1274" y="6632" font-family="DM Serif Display, sans-serif" font-size="23" fill="#1a1024">Your Problem Solved</text>
+<text x="1274" y="6682" font-family="Inter, sans-serif" font-size="14" fill="#4c4b50">Get back to peace of mind with experts on your side.</text>
+<rect x="0" y="6252" width="1920" height="640" fill="none" stroke="#6a2771" stroke-width="1" stroke-dasharray="6 4" opacity="0.25" data-artboard="06 — How It Works"/>
+<!-- 07 — Why Choose Us -->
+<rect x="0" y="6892" width="1920" height="880" fill="#3a164d"/>
+<rect x="352" y="6978" width="28" height="1" fill="#a47864"/><text x="392" y="6986" font-family="Inter, sans-serif" font-size="12" fill="#a47864" font-weight="700" letter-spacing="0.18em">WHY CHOOSE US</text>
+<text x="352" y="7052" font-family="DM Serif Display, sans-serif" font-size="64" fill="#f5efe2">We are committed to take care of clients seriously.</text>
+<text x="352" y="7152" font-family="Inter, sans-serif" font-size="19" fill="#f5efe2">Taylor Made Law's content and attorney matching standards are overseen by licensed legal professionals.</text>
+<text x="352" y="7272" font-family="DM Serif Display, sans-serif" font-size="48" fill="#f5efe2">92%</text>
+<text x="460" y="7272" font-family="DM Serif Display, sans-serif" font-size="22" fill="#f5efe2">Clients Satisfied</text>
+<text x="720" y="7272" font-family="DM Serif Display, sans-serif" font-size="48" fill="#f5efe2">96%</text>
+<text x="830" y="7272" font-family="DM Serif Display, sans-serif" font-size="22" fill="#f5efe2">Case Success</text>
+<rect x="352" y="7372" width="200" height="56" fill="#993333" rx="28"/>
+<text x="452" y="7407" font-family="Inter, sans-serif" font-size="16" fill="#ffffff" font-weight="700" text-anchor="middle">Get Fitted</text>
+<image x="1140" y="6992" width="460" height="680" href="assets/export/concierge.jpg" preserveAspectRatio="xMidYMid meet" clip-path="inset(0 round 28px)"/>
+<rect x="1300" y="7512" width="280" height="140" fill="#ffffff" rx="18"/>
+<text x="1440" y="7592" font-family="DM Serif Display, sans-serif" font-size="18" fill="#1a1024" text-anchor="middle">Justice without service is just an empty robe.</text>
+<rect x="0" y="6892" width="1920" height="880" fill="none" stroke="#6a2771" stroke-width="1" stroke-dasharray="6 4" opacity="0.25" data-artboard="07 — Why Choose Us"/>
+<!-- 10 — Final CTA -->
+<image x="0" y="7772" width="1920" height="720" href="assets/export/final-cta-bg.jpg" preserveAspectRatio="xMidYMid slice"/>
+<rect x="0" y="7772" width="1920" height="720" fill="#3a164d" opacity="0.82"/>
+<rect x="860" y="7898" width="28" height="1" fill="#a47864"/><text x="900" y="7906" font-family="Inter, sans-serif" font-size="12" fill="#a47864" font-weight="700" letter-spacing="0.18em">READY WHEN YOU ARE</text>
+<text x="960" y="7992" font-family="DM Serif Display, sans-serif" font-size="80" fill="#f5efe2" text-anchor="middle">Get matched with the right lawyer. Right now.</text>
+<text x="960" y="8112" font-family="Inter, sans-serif" font-size="19" fill="#f5efe2" text-anchor="middle">Don't settle for the first lawyer you find. Let Taylor Made Law find the attorney who is truly fitted to your case.</text>
+<rect x="740" y="8212" width="200" height="56" fill="#993333" rx="28"/>
+<text x="840" y="8247" font-family="Inter, sans-serif" font-size="16" fill="#ffffff" font-weight="700" text-anchor="middle">Get Fitted</text>
+<rect x="0" y="7772" width="1920" height="720" fill="none" stroke="#6a2771" stroke-width="1" stroke-dasharray="6 4" opacity="0.25" data-artboard="10 — Final CTA"/>
+<!-- 12 — Footer -->
+<rect x="0" y="8492" width="1920" height="520" fill="#1a1024"/>
+<text x="352" y="8572" font-family="DM Serif Display, sans-serif" font-size="20" fill="#f5efe2" font-weight="700">Taylor Made Law</text>
+<text x="352" y="8612" font-family="Inter, sans-serif" font-size="14" fill="#f5efe2">Taylor Made Law connects you with vetted, licensed attorneys across all 50 states. Your digital tailor for a better legal fit.</text>
+<text x="840" y="8572" font-family="Inter, sans-serif" font-size="12" fill="#c49b8a" font-weight="700" letter-spacing="0.16em">FOR CLIENTS</text>
+<text x="840" y="8612" font-family="Inter, sans-serif" font-size="14" fill="#f5efe2">Find a Lawyer</text>
+<text x="840" y="8640" font-family="Inter, sans-serif" font-size="14" fill="#f5efe2">How it Works</text>
+<text x="840" y="8668" font-family="Inter, sans-serif" font-size="14" fill="#f5efe2">Submit a Case</text>
+<text x="1060" y="8572" font-family="Inter, sans-serif" font-size="12" fill="#c49b8a" font-weight="700" letter-spacing="0.16em">FOR LAWYERS</text>
+<text x="1060" y="8612" font-family="Inter, sans-serif" font-size="14" fill="#f5efe2">Apply to the Network</text>
+<text x="1060" y="8640" font-family="Inter, sans-serif" font-size="14" fill="#f5efe2">Case Exchange</text>
+<text x="1060" y="8668" font-family="Inter, sans-serif" font-size="14" fill="#f5efe2">Circles</text>
+<text x="1280" y="8572" font-family="Inter, sans-serif" font-size="12" fill="#c49b8a" font-weight="700" letter-spacing="0.16em">COMPANY</text>
+<text x="1280" y="8612" font-family="Inter, sans-serif" font-size="14" fill="#f5efe2">About</text>
+<text x="1280" y="8640" font-family="Inter, sans-serif" font-size="14" fill="#f5efe2">Press</text>
+<text x="1280" y="8668" font-family="Inter, sans-serif" font-size="14" fill="#f5efe2">Careers</text>
+<text x="352" y="8952" font-family="Inter, sans-serif" font-size="12" fill="#6f6e74">© 2026 Taylor Made Law. All rights reserved.</text>
+<rect x="0" y="8492" width="1920" height="520" fill="none" stroke="#6a2771" stroke-width="1" stroke-dasharray="6 4" opacity="0.25" data-artboard="12 — Footer"/>
+</svg>

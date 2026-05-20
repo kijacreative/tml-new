@@ -1,0 +1,226 @@
+/* Taylor Made Law — Design Tokens
+   Brand palette from official Branding Guidelines PDF.
+   Type system modernized — keeps Montserrat for logo/display per guidelines,
+   uses DM Serif Display for editorial display moments (echoing the serif logotype),
+   and Inter for body (matches the in-product codebase). */
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=DM+Serif+Display:ital@0;1&family=Inter:wght@400;500;600;700;800&display=swap');
+
+:root {
+  /* ── BRAND COLORS (per Branding Guidelines) ─────────────── */
+  --tml-crushed-purple: #6a2771;     /* Crushed Purple — primary brand */
+  --tml-crushed-purple-deep: #3a164d; /* In-product deep purple variant */
+  --tml-crushed-purple-light: #8c3d94;
+  --tml-mocha-mousse: #a47864;       /* Mocha Mousse — copper accent */
+  --tml-mocha-mousse-light: #c49b8a;
+  --tml-mocha-mousse-dark: #7d5a4a;
+  --tml-soft-cream: #f5efe2;         /* Soft Cream — background */
+  --tml-soft-cream-warm: #faf8f5;    /* In-product warm cream */
+  --tml-cherry-red: #993333;         /* Sweet Cherry Red — secondary brand */
+  --tml-shady-character: #4c4b50;    /* Shady Character — neutral dark */
+
+  /* ── SEMANTIC COLOR TOKENS ──────────────────────────────── */
+  --bg-page:       var(--tml-soft-cream-warm);
+  --bg-surface:    #ffffff;
+  --bg-cream:      var(--tml-soft-cream);
+  --bg-inverse:    var(--tml-crushed-purple-deep);
+  --bg-overlay:    rgba(58, 22, 77, 0.85);
+
+  --fg-1:          #1a1024;          /* primary text */
+  --fg-2:          #4c4b50;          /* secondary text — Shady Character */
+  --fg-3:          #6f6e74;          /* muted text */
+  --fg-4:          #a8a7ad;          /* placeholder / disabled */
+  --fg-on-purple:  #f5efe2;
+  --fg-on-mocha:   #ffffff;
+
+  --border-default: #e8e2d4;         /* warm cream-tinted border */
+  --border-strong:  #d4cdb9;
+  --border-purple:  rgba(58, 22, 77, 0.15);
+
+  --accent-purple: var(--tml-crushed-purple-deep);
+  --accent-mocha:  var(--tml-mocha-mousse);
+  --accent-cherry: var(--tml-cherry-red);
+
+  --status-success: #15803d;
+  --status-success-bg: #dcfce7;
+  --status-warning: #b45309;
+  --status-warning-bg: #fef3c7;
+  --status-danger:  #b91c1c;
+  --status-danger-bg: #fee2e2;
+  --status-info:    #1d4ed8;
+  --status-info-bg: #dbeafe;
+
+  /* Brand gradient — Purple → Cherry per guidelines (allowed gradation) */
+  --gradient-brand: linear-gradient(135deg, #3a164d 0%, #6a2771 50%, #993333 100%);
+  --gradient-mocha: linear-gradient(135deg, #a47864 0%, #7d5a4a 100%);
+  --gradient-cream-fade: linear-gradient(180deg, transparent 0%, var(--tml-soft-cream-warm) 100%);
+
+  /* ── TYPE FAMILIES ──────────────────────────────────────── */
+  --font-logo:    "Montserrat", system-ui, sans-serif;       /* per guidelines */
+  --font-display: "DM Serif Display", "Playfair Display", Georgia, serif;
+  --font-body:    "Inter", system-ui, -apple-system, sans-serif;
+  --font-mono:    "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* ── TYPE SCALE ─────────────────────────────────────────── */
+  --text-xs:   0.75rem;     /* 12 */
+  --text-sm:   0.875rem;    /* 14 */
+  --text-base: 1rem;        /* 16 */
+  --text-lg:   1.125rem;    /* 18 */
+  --text-xl:   1.25rem;     /* 20 */
+  --text-2xl:  1.5rem;      /* 24 */
+  --text-3xl:  1.875rem;    /* 30 */
+  --text-4xl:  2.25rem;     /* 36 */
+  --text-5xl:  3rem;        /* 48 */
+  --text-6xl:  3.75rem;     /* 60 */
+  --text-7xl:  4.5rem;      /* 72 */
+
+  --weight-regular: 400;
+  --weight-medium:  500;
+  --weight-semibold: 600;
+  --weight-bold:    700;
+  --weight-extrabold: 800;
+  --weight-black:   900;
+
+  --leading-tight:   1.1;
+  --leading-snug:    1.25;
+  --leading-normal:  1.5;
+  --leading-relaxed: 1.65;
+
+  --tracking-tight:  -0.02em;
+  --tracking-normal: 0;
+  --tracking-wide:   0.04em;
+  --tracking-widest: 0.16em;        /* for ALL-CAPS eyebrows / labels */
+
+  /* ── SPACING ────────────────────────────────────────────── */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-20: 80px;
+  --space-24: 96px;
+
+  /* ── RADII ──────────────────────────────────────────────── */
+  --radius-xs: 4px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-2xl: 32px;
+  --radius-pill: 9999px;
+
+  /* ── SHADOWS ────────────────────────────────────────────── */
+  --shadow-xs: 0 1px 2px rgba(26, 16, 36, 0.05);
+  --shadow-sm: 0 2px 4px rgba(26, 16, 36, 0.06), 0 1px 2px rgba(26, 16, 36, 0.04);
+  --shadow-md: 0 4px 12px rgba(26, 16, 36, 0.08), 0 2px 4px rgba(26, 16, 36, 0.04);
+  --shadow-lg: 0 12px 32px rgba(26, 16, 36, 0.10), 0 4px 8px rgba(26, 16, 36, 0.04);
+  --shadow-xl: 0 24px 64px rgba(26, 16, 36, 0.14), 0 8px 16px rgba(26, 16, 36, 0.06);
+  --shadow-purple: 0 12px 32px rgba(58, 22, 77, 0.20);
+  --shadow-mocha:  0 8px 24px rgba(164, 120, 100, 0.28);
+
+  /* ── MOTION ─────────────────────────────────────────────── */
+  --ease-out:   cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-inout: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-fast:   150ms;
+  --dur-base:   250ms;
+  --dur-slow:   450ms;
+}
+
+/* ── SEMANTIC TYPE STYLES ─────────────────────────────────── */
+.tml-eyebrow {
+  font-family: var(--font-body);
+  font-size: var(--text-xs);
+  font-weight: var(--weight-semibold);
+  letter-spacing: var(--tracking-widest);
+  text-transform: uppercase;
+  color: var(--accent-mocha);
+}
+
+.tml-display-xl {
+  font-family: var(--font-display);
+  font-size: clamp(3rem, 7vw, 5.5rem);
+  line-height: 0.95;
+  letter-spacing: var(--tracking-tight);
+  color: var(--fg-1);
+}
+
+.tml-display {
+  font-family: var(--font-display);
+  font-size: clamp(2.25rem, 5vw, 4rem);
+  line-height: 1;
+  letter-spacing: var(--tracking-tight);
+  color: var(--fg-1);
+}
+
+.tml-h1 {
+  font-family: var(--font-display);
+  font-size: var(--text-5xl);
+  font-weight: var(--weight-regular);
+  line-height: var(--leading-tight);
+  letter-spacing: var(--tracking-tight);
+  color: var(--fg-1);
+}
+
+.tml-h2 {
+  font-family: var(--font-display);
+  font-size: var(--text-4xl);
+  line-height: var(--leading-tight);
+  letter-spacing: var(--tracking-tight);
+  color: var(--fg-1);
+}
+
+.tml-h3 {
+  font-family: var(--font-body);
+  font-size: var(--text-2xl);
+  font-weight: var(--weight-bold);
+  line-height: var(--leading-snug);
+  color: var(--fg-1);
+}
+
+.tml-h4 {
+  font-family: var(--font-body);
+  font-size: var(--text-xl);
+  font-weight: var(--weight-semibold);
+  line-height: var(--leading-snug);
+  color: var(--fg-1);
+}
+
+.tml-body-lg {
+  font-family: var(--font-body);
+  font-size: var(--text-lg);
+  line-height: var(--leading-relaxed);
+  color: var(--fg-2);
+}
+
+.tml-body {
+  font-family: var(--font-body);
+  font-size: var(--text-base);
+  line-height: var(--leading-normal);
+  color: var(--fg-2);
+}
+
+.tml-body-sm {
+  font-family: var(--font-body);
+  font-size: var(--text-sm);
+  line-height: var(--leading-normal);
+  color: var(--fg-3);
+}
+
+.tml-caption {
+  font-family: var(--font-body);
+  font-size: var(--text-xs);
+  line-height: var(--leading-snug);
+  color: var(--fg-3);
+}
+
+.tml-logo-mark {
+  font-family: var(--font-logo);
+  font-weight: var(--weight-extrabold);
+  letter-spacing: var(--tracking-tight);
+  text-transform: uppercase;
+}
